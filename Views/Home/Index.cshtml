@@ -1,0 +1,24 @@
+﻿@{
+    ViewData["Title"] = "Home";
+    Layout = "~/Views/Shared/_Layout.cshtml";
+}
+
+<section class="py-5 bg-light">
+  <div class="container">
+    <div class="row align-items-center g-4">
+      <div class="col-lg-6">
+        <h1 class="display-5 fw-bold">Bienvenido a ComicStore</h1>
+        <p class="lead mb-4">
+          Explora nuestra colección de cómics por series, editoriales, año y más.
+          Usa los filtros en la sección <strong>Store</strong> para encontrar tus favoritos.
+        </p>
+        <a class="btn btn-primary btn-lg" asp-controller="Comics" asp-action="Listar">Ir a la Store</a>
+      </div>
+      <div class="col-lg-6 text-center">
+        <!-- Pega aquí tu URL de imagen -->
+        <img src="https://www.discoverlosangeles.com/sites/default/files/styles/max_1920x1920_kraken/public/business/the-comic-bug-manhattan-beach/c_fit-w_1920-h_1440-crm-la-the-comic-bug-manhattan-beach_f898ffbc-5056-a36f-23a3179426ba8b9f-f898fb395056a36_f89909be-5056-a36f-23ee1ce4ad9d8414.jpg.webp?itok=LIs1h8lx&width=1600&height=1200&fit=crop&quality=78&auto=webp"
+             class="img-fluid rounded shadow" alt="Hero de cómics">
+      </div>
+    </div>
+  </div>
+</section>
